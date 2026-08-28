@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadhya AI Teacher</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #222;
+    }
+
+    .header {
+      background: #5b4ce2;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+      border-radius: 0 0 25px 25px;
+    }
+
+    .header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 15px;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 18px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .card p {
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .button {
+      display: block;
+      width: 100%;
+      border: none;
+      background: #5b4ce2;
+      color: white;
+      padding: 15px;
+      border-radius: 12px;
+      font-size: 16px;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      opacity: 0.9;
+    }
+
+    .welcome {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h1>🎓 Sadhya AI Teacher</h1>
+    <p>आपका Personal AI Teacher</p>
+  </div>
+
+  <div class="container">
+
+    <div class="welcome">
+      <h2>नमस्ते विद्यार्थी 👋</h2>
+      <p>आज क्या सीखना चाहते हैं?</p>
+    </div>
+
+    <div class="card">
+      <h2>👨‍🏫 AI Teacher</h2>
+      <p>अपने सवाल पूछिए और आसान भाषा में उत्तर पाइए।</p>
+      <button class="button" onclick="alert('AI Teacher जल्द ही तैयार होगा!')">
+        AI Teacher खोलें
+      </button>
+    </div>
+
+    <div class="card">
+      <h2>📝 Practice Test</h2>
+      <p>अपने ज्ञान को MCQ Test से जांचें।</p>
+      <button class="button" onclick="alert('Practice Test जल्द ही आएगा!')">
+        Test शुरू करें
+      </button>
+    </div>
+
+    <div class="card">
+      <h2>📊 My Performance</h2>
+      <p>अपने test scores और learning progress देखें।</p>
+      <button class="button" onclick="alert('Performance Dashboard जल्द आएगा!')">
+        Performance देखें
+      </button>
+    </div>
+
+    <div class="card">
+      <h2>📚 Study Material</h2>
+      <p>Class और subject के अनुसार study material पढ़ें।</p>
+      <button class="button" onclick="alert('Study Material जल्द आएगा!')">
+        Material खोलें
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
